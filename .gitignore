@@ -1,0 +1,7 @@
+.local/
+*.log
+*.zip
+.env
+.env.*
+*.tmp
+node_modules/
