@@ -1,12 +1,14 @@
 # DesktopRelay
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Windows 上的 Codex 与 DeepSeek Harness 桌面协作工具。每台电脑单独安装，绑定一个本地业务项目和一个 Codex 验收会话。业务项目可以与工具分盘存放，无需将源码搬进这个目录。
 
 **工作流程**　Codex 准备工单 → DeepSeek 桌面可见执行 → 本地完工事件通知原 Codex 会话 → Codex 对照代码和测试独立验收 → 按授权继续、返工或停下。没有定时任务、后台模型、网络监听端口、跨机同步或自动发布。
 
 ## 第二台电脑快速开始
 
-1. 安装 Git for Windows，使用有权限的 GitHub 账号登录。在本机可写的 NTFS 目录内打开 PowerShell，执行以下命令。目录已有 DesktopRelay 仓库时直接按下方更新步骤操作。
+1. 安装 Git for Windows。本仓库已公开，可直接克隆。在本机可写的 NTFS 目录内打开 PowerShell，执行以下命令。目录已有 DesktopRelay 仓库时直接按下方更新步骤操作。
 
    ```powershell
    git clone https://github.com/siyu54952-bot/DesktopRelay.git
@@ -73,6 +75,14 @@ git pull --ff-only origin main
 ```
 
 如果 Git 提示分支已分叉，请先核对本地提交和远端差异，保留双方改动。更新只涉及协作工具的受跟踪文件。每台设备的绑定、模型配置、窗口数据和工单保存在本地 `.local/`，不要复制、强制加入 Git 或提交。业务项目按自己的仓库单独同步。
+
+## 参与贡献
+
+欢迎通过 Issue 报告问题、提出建议，或提交 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。提交前请运行 `\relay.cmd test`（或 `node test.cjs`）确认离线测试通过，并确保没有提交 `.local/` 下的本机数据或任何密钥。
+
+## 许可证
+
+本项目基于 [MIT License](LICENSE) 开源，Copyright (c) 2026 siyu54952-bot。
 
 ## 实现选择
 
